@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Igura.com | Smart Online Marketplace</title>
+
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f4f4;color:#333}
+
+/* NAVBAR */
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 40px;background:#0a0a0a;color:white;position:sticky;top:0;z-index:1000}
+nav h1{margin:0;font-size:24px;color:#00ffcc}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#00ffcc}
+
+/* HERO */
+.hero{background:linear-gradient(to right,#000000,#1f1f1f);color:white;padding:80px 20px;text-align:center}
+.hero h2{font-size:40px;margin-bottom:10px}
+.hero p{color:#ccc}
+.btn{display:inline-block;margin-top:20px;padding:12px 25px;background:#00ffcc;color:black;border-radius:25px;text-decoration:none;font-weight:bold}
+
+/* SECTIONS */
+.section{padding:60px 20px;text-align:center}
+
+/* PRODUCTS */
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;padding:20px}
+.card{background:white;padding:20px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+.card img{width:100%;border-radius:10px}
+.card h3{margin:10px 0}
+.price{color:#00aa88;font-weight:bold}
+
+/* ABOUT */
+.about{max-width:800px;margin:auto;color:#555;line-height:1.6}
+
+/* CONTACT */
+.contact p{margin:5px 0}
+
+/* FOOTER */
+footer{background:#0a0a0a;color:#aaa;text-align:center;padding:20px}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<h1>IGURA.COM</h1>
+<div>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h2>Welcome to Igura.com</h2>
+<p>Your trusted online marketplace for quality products & services</p>
+<a href="#shop" class="btn">Start Shopping</a>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="section">
+<h2>Featured Products</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="product">
+<h3>Wireless Headphones</h3>
+<p class="price">$50</p>
+<a class="btn" href="#">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="product">
+<h3>Smart Watch</h3>
+<p class="price">$80</p>
+<a class="btn" href="#">Buy Now</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="product">
+<h3>DJ Equipment</h3>
+<p class="price">$120</p>
+<a class="btn" href="#">Buy Now</a>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>About Igura</h2>
+<p class="about">
+Igura.com is a modern commercial platform designed to connect buyers and sellers in a simple and secure way. We provide quality electronics, fashion, DJ equipment and digital services. Our goal is to make online shopping fast, safe and affordable for everyone.
+</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+<h2>Contact Us</h2>
+<p>Email: support@igura.com</p>
+<p>Phone: +250 XXX XXX XXX</p>
+<p>Location: Kigali, Rwanda</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Igura.com - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
